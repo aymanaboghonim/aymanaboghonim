@@ -1,69 +1,50 @@
 # Hi, I'm Ayman Aboghonim 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ayman-aboghonim)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/aymanaboghonim)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:aymanaboghonim@gmail.com)
+**AI Engineer · Computer Vision & Agentic AI · Speaker & mentor in AI communities**
 
-> **Senior AI Engineer | Multimodal & Vision Systems | LLM Reliability & MLOps**
+I own ML work end to end: I take a business problem, build the data, train the model, and hand it over to production. For 5 years I did this for Saudi government clients at GeoTech, working remotely from Egypt and reporting directly to the VP of Data Science & AI.
 
-Results-driven **Senior AI Engineer** with 5 years of experience owning the end-to-end lifecycle of production AI and computer vision systems—from business requirement scoping and data strategy to cloud deployment and executive reporting.
-
-My work bridges high-resolution visual modeling with generative AI—architecting multimodal inspection pipelines (Vision + VLM), leading large-scale data operations, and engineering resource-efficient serving platforms governed by strict reliability contracts and full-stack observability.
+📍 Egypt · open to remote, on-site and relocation · Arabic (native), English (professional)
 
 ---
 
-### 🛠️ Core Competencies & Technical Architecture
+## 🛰️ At work: computer vision in production (GeoTech, 2021–2026)
 
-| Domain | Core Stack & Frameworks |
-| :--- | :--- |
-| **AI & Multimodal Systems** | YOLOv8 / YOLOv11, PyTorch, Vision-Language Models (VLMs), RAG Architectures, Hybrid Search, Agentic Workflows (LangGraph), Spatial Inference (SAHI), OpenCV |
-| **Software & Reliability** | Python 3.12, FastAPI, AsyncIO, RESTful APIs, Schema Governance (Pydantic v2), Deterministic Guardrails & AST Validation (`sqlglot`), SQL |
-| **Cloud, MLOps & Serving** | GCP (Vertex AI, Kubeflow Pipelines), AWS, Azure DevOps, vLLM, Docker, Kubernetes (k3s) |
-| **System & AI Observability** | OpenTelemetry (OTel), Grafana LGTM Stack (Loki, Grafana, Tempo, Mimir/Prometheus), LLM Tracing & Evaluation (Langfuse, DeepEval) |
-| **Leadership & Delivery** | End-to-End Solution Ownership, Data Operations & QA Governance, Cross-Functional Collaboration, Cost Optimization |
+- Built **building detection (YOLO)** and **building segmentation (Detectron2)** models on satellite imagery. Both run in production.
+- Designed a Kingdom-wide satellite dataset and led annotation on **Labelbox**: labeling guides, quality review, a 3–5 person team, and a 138K-image pipeline.
+- Ran and configured training and evaluation pipelines on **GCP Vertex AI (Kubeflow)**, then handed models to the deployment team.
+- Built detectors for street-level city inspection and worked on a **vision-language PoC with Gemini**.
 
----
+*Company code is private. The projects below are my own work.*
 
-### 🚀 Engineering Projects & Production Focus
+## 🤖 My own projects: agentic AI and LLM systems
 
-#### 🛡️ [sql-circuit-guard | Deterministic LLM Guardrail Engine](https://github.com/aymanaboghonim/sql-circuit-guard)
-*Open-source reliability layer enforcing AST-based query validation, read-only safety, and schema governance between LLMs and SQL engines.*
-- **Deterministic AST Validation:** Traverses Abstract Syntax Trees (`sqlglot`) to deterministically block destructive commands (`DROP`, `DELETE`, `UPDATE`, `ALTER`) and malformed syntax prior to execution.
-- **Self-Correcting Workflows:** Implements schema-aware reflection routines that guide local and cloud LLMs to resolve schema and column mismatches autonomously.
-- **Strict Safety Contracts:** Backed by Pydantic v2 schema enforcement and asynchronous state machines for predictable production execution.
+| Project | What it is | Stack |
+|---|---|---|
+| [**odoo-agentic-retention-engine**](https://github.com/aymanaboghonim/odoo-agentic-retention-engine) | LLM agent that drafts bilingual cart-recovery offers for Odoo. Safety gate in code: big discounts are rejected, medium ones go to human approval. Deployed on AWS. | Python, FastAPI, PostgreSQL + pgvector, Terraform, AWS |
+| [**sql-circuit-guard**](https://github.com/aymanaboghonim/sql-circuit-guard) | Read-only Text-to-SQL with a local LLM. AST validation blocks destructive SQL before it runs; bounded self-correction loop. | Python, Ollama, sqlglot, OpenTelemetry, Langfuse |
+| [**nanoserve-llm**](https://github.com/aymanaboghonim/nanoserve-llm) | Learning lab: serving a small LLM on Kubernetes on my own 8 GB GPU. | k3s, KServe, vLLM, Envoy, Prometheus, Grafana |
+| [**rahhal-adk**](https://github.com/aymanaboghonim/rahhal-adk) | Arabic travel-logistics agent built step by step with Google ADK, written up as Arabic lessons for other learners. | Python, Google ADK |
 
-#### ⚡ [NanoServe | LLM Inference & Serving Benchmark](https://github.com/aymanaboghonim/nanoserve-llm)
-*Lightweight model-serving environment engineered for low-latency, cost-controlled LLM inference under hardware constraints.*
-- **Serving Architecture:** Deployed open-weight LLMs using vLLM, Docker, and single-node Kubernetes (k3s) with OpenAI-compatible API contracts.
-- **Compute Optimization:** Benchmarked INT4 quantization, KV-cache utilization, and memory/latency trade-offs to prevent OOM bottlenecks under strict compute budgets.
-- **End-to-End Observability:** Instrumented real-time telemetry, latency metrics, and LLM trace evaluation using OpenTelemetry (OTel), the Grafana LGTM stack, and Langfuse.
+## 🎤 Talks and community
 
-#### 🛰️ Enterprise Multimodal & Geospatial Vision Systems
-*End-to-end production modeling, automated compliance auditing, and data strategy across large-scale municipal and satellite inspection initiatives.*
-- **Multimodal AI Architecture:** Designed two-stage automated compliance pipelines coupling real-time object detection models with downstream Vision-Language Models (VLMs) using structured prompting and strict Pydantic schemas.
-- **Spatial Optimization:** Led training and deployment across satellite and street-level imagery (building footprint extraction, agricultural segmentation, urban asset detection), integrating custom post-processing and SAHI to boost small-object recall without increasing training compute costs.
-- **Data Strategy & Cloud MLOps:** Directed annotation operations and QA governance across 138K+ high-resolution images (8 municipal categories), while orchestrating cost-optimized batch training and evaluation pipelines on GCP Vertex AI and Kubeflow.
+- **Talks:** AI-Augmented DevOps Lifecycle ([Arabic](https://www.youtube.com/watch?v=0Id7UaOeQNY) · [English](https://www.youtube.com/watch?v=JV_eBwRS9uc)) · [AI Impact on Work & Adoption](https://www.youtube.com/watch?v=mk-6QnHf5Qw) · [AI in DevOps, joint session](https://www.youtube.com/watch?v=2JD6PNp3f2Y)
+- **MLOps MENA:** course facilitator and technical reviewer for the AI Architecture Design course.
+- **DevOps Visions / Elmentor:** led the group advisors and ran a GitHub Copilot (GH-300) study group.
+- Mentoring people on their careers in tech.
 
----
+## 🛠️ Tools
 
-### 🏆 Certifications & Credentials
+- **Daily:** Python, PyTorch, YOLO (Ultralytics), object detection and segmentation, Labelbox, Git/GitHub, AI coding tools
+- **Used on projects:** Detectron2, SAHI, OpenCV, GCP Vertex AI, Gemini / OpenAI APIs, RAG, FastAPI, Docker, PostgreSQL, Azure DevOps
+- **Exploring:** LangGraph, vLLM, Kubernetes, Google ADK, LLM observability
 
-- **AWS Certified Machine Learning – Specialty** — Amazon Web Services
-- **GitHub Copilot Certification (GH-300)** — Microsoft / GitHub
-- **Microsoft Certified: Azure AI Fundamentals (AI-900)** — Microsoft
+## 🏅 Certifications
 
----
+- GitHub Copilot (GH-300), 2025
+- Microsoft Azure AI Fundamentals (AI-900), 2025
+- AWS Certified Machine Learning – Specialty, 2021 (expired 2024)
 
-### 🤝 Technical Leadership & Community
+## 📫 Contact
 
-- **Technical Community & Advisory Lead @ DevOps Visions & Elmentor Program:**
-  - **Engineering Enablement:** Designed and delivered hands-on technical workshops for software engineers on integrating AI-assisted development workflows (GitHub Copilot across the SDLC) and cloud observability practices.
-  - **Program Delivery & Mentorship:** Collaborated with industry leads and Microsoft MVPs to structure technical learning tracks via Azure DevOps, mentoring engineers on production Python standards, API design, and career progression.
-
----
-
-### 📫 Connect & Collaborate
-
-- **LinkedIn:** [linkedin.com/in/ayman-aboghonim](https://linkedin.com/in/ayman-aboghonim)
-- **GitHub:** [github.com/aymanaboghonim](https://github.com/aymanaboghonim)
-- **Email:** [aymanaboghonim@gmail.com](mailto:aymanaboghonim@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ayman-aboghonim/) · aymanaboghonim@gmail.com
